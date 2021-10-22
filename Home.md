@@ -1,1 +1,7 @@
-Welcome to the plotmap wiki!
+
+
+
+- [Features](Features)
+- [Definition](Definition)
+- [UI](UI)
+
