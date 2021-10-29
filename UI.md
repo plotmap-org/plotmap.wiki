@@ -1,7 +1,14 @@
 
-## Primary Navigation
+## Main Screen
+Contains a list of stories. Can have a default story called Idea Catalog.
+Can also contain a search that goes across all stories, plots, settings, events, characters.
+
+
+
+## Primary Story Navigation
 The navigation panel will contain top level links for
 - Plotmap
+- Themes
 - Characters
 - Settings
 
@@ -9,7 +16,9 @@ Depending on what is selected the secondary navigation items will show.
 
 ### Plotmap
 - Shows a list of plots
-- Default plot is "draft" 
+- Default plot is "draft" - or -
+- P0: Backstory
+- P1: Central Plot
 - Each plot has an ID : p0 (draft), p1, p2, p3, p4 
 - Each item has a checkbox to include events in the main view
 - And a plus button to add event to that plot
@@ -75,5 +84,8 @@ Opens when selecting a plot (i.e. from the navigation panel)
 (similar to character)
 
 
+## Themes main content
+Just a list of themes.
+It is not expected to have many themes and themes do not link to anything else
 
 

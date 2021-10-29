@@ -1,8 +1,13 @@
 
 ## TODO
-Identify the primary features and create issues for each.
+- Identify the primary features and create issues for each.
+- Define and use milestones for these issues
 
-Also use milestones.
+
+
+## Idea Catalog
+Plotmap can also be a place to record ideas on plots, characters, settings, events, etc. outside of a story. This could be done by simply creating a new story and naming it a catalog.
+
 
 
 
