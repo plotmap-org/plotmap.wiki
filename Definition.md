@@ -14,33 +14,7 @@
 
 ### Plot Data
 ```json
-{
-    id: Number,
-    storyId: Number,
-    name: String,
-    description: String,
-    color: String,
-    events: [{
-        id: Number,
-        settingId: Number,
-        characters: [{
-            characterId: Number
-        }],
-        description: String,
-        type: String, // ? Backstory, Scene, Time, Note
-        prose: String, // the actual story content
-        sequentialOrder: Number, // potential feature
-        dateTime: Date // could support/set sequential order
-    }],
-    characters: [{
-        characterId: Number,
-        plotPoint: String
-    }],
-    settings: [{
-        settingId: Number,
-        plotPoint: String
-    }]
-}
+
 ```
 
 
@@ -60,7 +34,31 @@ Review this data structure:
         characterId: Number
     }],
     plots: [{
-        plotId: Number
+        id: Number,
+        storyId: Number,
+        name: String,
+        description: String,
+        color: String,
+        events: [{
+            id: Number,
+            settingId: Number,
+            characters: [{
+                characterId: Number
+            }],
+            description: String,
+            type: String, // ? Backstory, Scene, Time, Note
+            prose: String, // the actual story content
+            sequentialOrder: Number, // potential feature
+            dateTime: Date // could support/set sequential order
+        }],
+        characters: [{
+            characterId: Number,
+            plotPoint: String
+        }],
+        settings: [{
+            settingId: Number,
+            plotPoint: String
+        }]
     }],
     chapters: [{
         id: "id",
@@ -93,6 +91,7 @@ Review this data structure:
         name: String,
         description: String,
         significantEvents: [{
+            storyId: Number,
             plotId: Number,
             eventId: Number
         }],
