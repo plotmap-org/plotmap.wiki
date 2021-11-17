@@ -1,7 +1,21 @@
 
 ## TODO
-- Identify the primary features and create issues for each.
+- Add issues/features to project
 - Define and use milestones for these issues
+
+
+
+## Bootstrapping features
+- Git project created (with issues)
+  - Issue types should include a checked list (include dark-theme for UI components)
+- Screen layout and primary navigation
+- Build pipeline, build/test/deploy
+- Login
+
+## UI Features
+- Add features from UI markdown file
+
+
 
 
 
@@ -9,10 +23,9 @@
 Plotmap can also be a place to record ideas on plots, characters, settings, events, etc. outside of a story. This could be done by simply creating a new story and naming it a catalog.
 
 
-
-
 ## Light/Dark Mode
 The UI should support both light and dark modes
+This should be put as a checkbox item on all UI stories
 
 
 ## Publish

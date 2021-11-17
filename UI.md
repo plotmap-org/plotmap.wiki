@@ -35,7 +35,7 @@ Depending on what is selected the secondary navigation items will show.
 - Events can be divided into sections for further organization 
 - A section can optionally have text to describe the separation of events. 
 - Each section can have a property that denotes this is a chapter division 
-- Chapters (and sections) can be collpased (chapters will be collapsed till the next chapter, and sections will be collapsed till the next section)
+- Chapters (and sections) can be collapsed (chapters will be collapsed till the next chapter, and sections will be collapsed till the next section)
 - There may need to be additional text/notes/detail per divider/chapter 
 
 
